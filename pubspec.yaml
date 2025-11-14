@@ -1,0 +1,28 @@
+name: myapp
+description: A new Flutter project.
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0        # Thư viện database SQLite
+  path_provider: ^2.1.1   # Để tìm đúng thư mục lưu database
+  provider: ^6.1.1        # Để quản lý State (trạng thái) của ứng dụng
+  intl: ^0.18.1           # Để định dạng ngày tháng (Date)
+  sqflite_common_ffi: ^2.3.1
+  sqflite_common_ffi_web: ^0.4.1
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+flutter:
+
+  # Thêm dòng này:
+  uses-material-design: true
